@@ -1,0 +1,52 @@
+.landing-container {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content-wrapper {
+  max-width: 600px;
+  text-align: center;
+}
+
+.logo-circle {
+  width: 60px;
+  height: 60px;
+}
+
+.headline {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+
+.subheadline {
+  font-size: 1rem;
+  color: #aaa;
+  margin-bottom: 1rem;
+}
+
+.features-grid.compact {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.feature-item {
+  font-size: 0.9rem;
+  padding: 0.5rem;
+}
+
+.button-group {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
